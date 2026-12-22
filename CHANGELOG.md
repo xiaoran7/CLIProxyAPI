@@ -5,6 +5,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+- Pin GitHub Actions to full commit SHAs and keep version hints for dependency updates.
+
 - 各语言 README 明确标注本 fork 已停止维护，链接最上游 router-for-me/CLIProxyAPI，并概述本分支保留的控制台、上游适配和调度改动。
 
 ### Fixed
